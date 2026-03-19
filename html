@@ -3,6 +3,18 @@
 <body>
   <h2>Normal Heading</h2>
   <p>This is normal text with <small>smaller text</small> inside it.</p>
-  <p><small>&copy; 2026 Company Name</small></p>
+  <p><small>&copy; 2026 Company Name!!</small></p>
+
+  <!-- NEW: Simple Input and Display -->
+    <input type="text" id="userInput" placeholder="Type something..." oninput="showText()">
+    <p>You typed: <span id="display"></span></p>
+
+    <script>
+        function showText() {
+            // This grabs what you type and puts it in the span tag
+            let val = document.getElementById('userInput').value;
+            document.getElementById('display').innerText = val;
+        }
+    </script>
 </body>
 </html>
